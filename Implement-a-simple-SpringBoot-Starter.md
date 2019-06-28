@@ -25,7 +25,7 @@ https://github.com/codeman-cs/SpringBoot/wiki/An-overview-of-25-Spring-Boot-core
 
 Before reading the following article, you need to master the usage of these annotations.
 
-## 实践
+## In Action
 The so-called Starter is actually a normal Maven project. So if we want to customize the Starter, we need to first create a normal Maven project. After the creation is complete, add the following dependencies.
 
 ```xml
@@ -191,7 +191,7 @@ Then create a new SpringBoot project and then add this dependency.
 
 As you can see, our starter does play a role, codemanService is automatically registered to our project.
 
-## Sum Pp
+## Summary
 
 Then if you want to write your own starter, you should give it a modification:
 
