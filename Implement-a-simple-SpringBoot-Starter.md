@@ -25,6 +25,10 @@ https://github.com/codeman-cs/SpringBoot/wiki/An-overview-of-25-Spring-Boot-core
 
 Before reading the following article, you need to master the usage of these annotations.
 
+The SourceCode of final project is here:
+
+https://github.com/codeman-springboot/CustomSpringBootStarter
+
 ## In Action
 The so-called Starter is actually a normal Maven project. So if we want to customize the Starter, we need to first create a normal Maven project. After the creation is complete, add the following dependencies.
 
