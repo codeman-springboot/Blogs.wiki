@@ -89,8 +89,8 @@ public enum WebApplicationType {
 
 The code is selected from the 2.X version. The above code is very simple to read, specifically:
 
-1. If the class `org.springframework.web.reactive.DispatcherHandler` exists in the application, it means that this is a reactive web application. When the project starts, it needs to load the reactive web server that starts the embedding.
+1. If the class `org.springframework.web.reactive.DispatcherHandler` exists in the classpath, it means that this is a reactive web application. When the project starts, SpringBoot will load a embedded reactive web server.
 
-2. If there is neither the `javax.servlet.Servlet` class in the application nor the `org.springframework.web.context.ConfigurableWebApplicationContext` class, then it indicates that the current application is not a web application, and there is no need to load the embedded web server at startup.
+2. If there is neither the `javax.servlet.Servlet` class nor the `org.springframework.web.context.ConfigurableWebApplicationContext` class in classpath, then the current application is not a web application, and there is no need to load a embedded web server at startup.
 
-3. Except the above two cases, it indicates that the current application is a web application of a servlet, and a web server (such as Tomcat) that starts the embedded servlet needs to be loaded at startup.
+3. Except the above two cases, it indicates that the current application is a servlet-based web application, and SpringBoot will load a embedded reactive web server at startup.
